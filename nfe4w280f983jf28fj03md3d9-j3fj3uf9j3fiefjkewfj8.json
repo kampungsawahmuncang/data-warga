@@ -1,0 +1,18 @@
+[
+  {
+  "no-kk": "7140147893470314071937410",
+  "rt": "001",
+  "rw": "010",
+  "anggota-keluarga": [
+      {
+        "nama": "Taryono",
+        "nik": "793854710754374183",
+        "tempat-lahir": "Sumedang",
+        "tanggal-lahir": "07-12-1973",
+        "status": "Kepala Keluarga",
+        "jenis-kelamin": "Laki-Laki",
+        "agama": "Islam"
+      }
+    ]
+  }
+]
